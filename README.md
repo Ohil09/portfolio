@@ -62,6 +62,7 @@
 | --- | --- | --- |
 | **Twisted Trails** | A browser-based command-driven maze puzzle game. | [Play the game](https://ohil09.github.io/Maze-Game/) |
 | **Blood Donor Management System** | A full-stack system for donor registration, blood inventory, requests, and administration. | [View project](https://blood-donor-management-system-t6hw.onrender.com) |
+| **Campus Event & Volunteer Management Hub** | A role-based platform for publishing campus events, managing registrations and volunteers, and reviewing feedback. | [View project](https://github.com/Ohil09/campus-event-management) |
 | **Portfolio** | My personal portfolio built with HTML, Tailwind CSS, and JavaScript. | [Visit site](https://ohil09.github.io/portfolio/) |
 
 ## 📬 Let’s connect
